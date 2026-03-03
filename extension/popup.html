@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aacharya Settings</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">🎓</div>
+    <div class="header-text">
+      <h1>Aacharya</h1>
+      <p>Your Vibe Coding Teacher</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>OpenAI API Key</h2>
+      <p class="hint">
+        Your key is stored locally in your browser and is never sent anywhere
+        except directly to OpenAI.
+        <a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener noreferrer">
+          Get a key ↗
+        </a>
+      </p>
+      <div class="input-group">
+        <input
+          type="password"
+          id="api-key-input"
+          placeholder="sk-…"
+          autocomplete="off"
+          spellcheck="false"
+          aria-label="OpenAI API key"
+        />
+        <button id="toggle-key-btn" title="Show/hide key" aria-label="Toggle key visibility">👁</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Model</h2>
+      <select id="model-select" aria-label="OpenAI model">
+        <option value="gpt-4o-mini">GPT-4o Mini (fast &amp; affordable)</option>
+        <option value="gpt-4o">GPT-4o (most capable)</option>
+        <option value="gpt-3.5-turbo">GPT-3.5 Turbo (legacy)</option>
+      </select>
+    </section>
+
+    <section class="card">
+      <h2>Explanation Depth</h2>
+      <p class="hint">How technical should Aacharya's explanations be?</p>
+      <div class="radio-group" role="radiogroup" aria-label="Explanation depth">
+        <label>
+          <input type="radio" name="depth" value="beginner" checked />
+          <span class="radio-label">
+            <strong>Beginner</strong> – Plain English, no jargon
+          </span>
+        </label>
+        <label>
+          <input type="radio" name="depth" value="intermediate" />
+          <span class="radio-label">
+            <strong>Intermediate</strong> – Basic terms explained
+          </span>
+        </label>
+        <label>
+          <input type="radio" name="depth" value="advanced" />
+          <span class="radio-label">
+            <strong>Advanced</strong> – Design decisions &amp; trade-offs
+          </span>
+        </label>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button id="save-btn" class="btn-primary">Save Settings</button>
+    </div>
+
+    <div id="status-msg" class="status" aria-live="polite"></div>
+  </main>
+
+  <footer>
+    <p>
+      Aacharya v1.0.0 &nbsp;·&nbsp;
+      <a href="https://github.com/pushpendradwivedi/VibeCoding_AAcharya" target="_blank" rel="noopener noreferrer">
+        GitHub ↗
+      </a>
+    </p>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
